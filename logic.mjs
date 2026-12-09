@@ -1,8 +1,8 @@
 // Menentukan tugas mana yang harus diingatkan SEKARANG (tanpa akses database, mudah dites).
 
-export const COLD_RESPONSES = 8;   // jawaban sebelum AI memakai jam favorit pengguna
+export const COLD_RESPONSES = 9999;   // jawaban sebelum AI memakai jam favorit pengguna
 export const COLD_EVERY_H = 2;     // fase awal: tiap 2 jam
-export const COLD_FROM = 8;        // fase awal: tidak sebelum jam 08:00
+export const COLD_FROM = 0;        // fase awal: tidak sebelum jam 08:00
 export const COLD_TO = 22;         // fase awal: tidak setelah jam 22:00
 export const WITHIN_DAYS = 7;      // mulai mengingatkan 7 hari sebelum deadline
 export const MAX_PER_RUN = 3;      // maksimal pengingat per pengguna tiap pengecekan
